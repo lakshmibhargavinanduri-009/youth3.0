@@ -1,0 +1,2 @@
+test_sarvamai
+SARVAM_API_KEY=sk_p6hify4x_1bjzYtgYGWiZiocsJV2Jawwg

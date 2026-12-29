@@ -1,0 +1,2 @@
+yuvanex_ai
+SARVAM_API_KEY=sk_m0okpekg_BcwZVrIvcdatPuiWZbGXVPG5
